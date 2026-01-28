@@ -1,0 +1,115 @@
+.slider-container {
+  position: relative;
+  width: 70%;
+  margin: 10px auto;
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: #191919;
+  transition: all 0.3s ease;
+}
+.slides-wrapper {
+  overflow: hidden;
+  width: 100%;
+}
+.slides {
+  display: flex;
+  transition: transform 0.6s ease-in-out;
+}
+.slide {
+  min-width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.slide img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+.slider-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: none;
+  color: #fff;
+  font-size: 1.8rem;
+  border-radius: 50%;
+  cursor: pointer;
+  z-index: 2;
+  background-color: #191919;
+  height: 45px;
+  width: 45px;
+  transition: 0.1s linear;
+  &:hover{box-shadow: 0 0 0 4px white;}
+  &:active{scale: 0.95;}
+}
+.slider-btn.prev {
+  left: 10px;
+}
+.slider-btn.next {
+  right: 10px;
+}
+.slide-counter {
+  position: absolute;
+  bottom: 15px;
+  right: 20px;
+  background-color: #191919;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.95rem;
+  color: #fff;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+.boxes{
+  width: 70%;
+  display: grid;
+  grid-auto-flow: column;
+  gap: 10px;
+}
+#one{
+  background-color: #ececec;
+  border-radius: 10px;
+  text-align: center;
+  padding-bottom: 14px;
+  display: flex; 
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+#boxtext{
+  font-size: 24px;
+  margin-top: 20px;
+}
+#boxbutton{
+  width: 95%;
+  height: 50px;
+  background-color: rgb(151, 0, 0);
+  color: white;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  transition: 0.1s linear;
+  font-size: 18px;
+  &:hover{box-shadow: 0 0 0 4px rgb(183, 8, 8);}
+  &:active{scale: 0.95;}
+}
+.example{
+  width: 50%;
+  height: 200px;
+  border-radius: 10px;
+  background-color: #191919;
+  margin: 10px;
+}
+
+
+@media(max-width:768px){
+  .slider-container,.boxes{width: 95%;}
+}
+@media(max-width:968px){
+  .slider-container,.boxes{width: 85%;}
+  .boxes{grid-auto-flow: row;}
+}
